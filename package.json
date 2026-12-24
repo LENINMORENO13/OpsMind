@@ -48,7 +48,7 @@
     "@google/genai": "^2.27.0",
     "@prisma/adapter-pg": "^7.10.0",
     "@prisma/client": "^7.10.0",
-    "axios": "^1.13.6",
+    "axios": "^1.22.0",
     "bcryptjs": "^3.0.3",
     "dotenv": "^17.3.1",
     "express": "^5.3.0",
